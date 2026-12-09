@@ -19,8 +19,8 @@ export default defineConfig({
       output: {
         entryFileNames: 'assets/app.js',
         assetFileNames: (a) => (a.name && a.name.endsWith('.css') && a.name !== 'index.css' ? 'assets/[name].[ext]' : 'assets/app.[ext]'),
-        // les jeux chargés à la demande gardent un nom fixe (pas de hash) : les builds écrasent les mêmes fichiers
-        chunkFileNames: 'assets/[name].js',
+        // les jeux chargés à la demande portent un hash : un app.js neuf ne charge jamais un ancien chunk resté en cache
+        chunkFileNames: 'assets/[name]-[hash].js',
       },
     },
   },
