@@ -381,7 +381,7 @@ function createChannelEl(data, index) {
     // Chaînes redessinées style Wii (channels-wii.js)
     const wiiCard = createWiiCard(data);
     if (wiiCard) return wiiCard;
-    if (data.type === 'moi') return createWiiPhotoCard(data, 'assets/maphoto.png', 'Alix Corbin', 'wii-photo--moi');
+    if (data.type === 'moi') return createWiiPhotoCard(data, 'assets/alix-corbin.jpg', 'Alix Corbin', 'wii-photo--moi');
     if (data.type === 'ihm') return createWiiPhotoCard(data, data.bg, (currentLang === 'en' && data.cardLabelEn) ? data.cardLabelEn : data.cardLabel);
 
     const div = document.createElement('div');
@@ -395,7 +395,7 @@ function createChannelEl(data, index) {
     if (data.type === 'moi') {
         div.innerHTML = `
             <div class="channel-inner moi-card-inner">
-                <img src="assets/maphoto.png" class="ch-bg" style="opacity:0.55;">
+                <img src="assets/alix-corbin.jpg" class="ch-bg" style="opacity:0.55;">
                 <div class="ch-gradient" style="background:linear-gradient(to top, rgba(10,10,30,0.85) 0%, rgba(10,10,30,0.2) 60%, transparent 100%)"></div>
                 <div class="moi-card-info">
                     <div class="moi-card-name">Alix Corbin</div>
@@ -712,7 +712,7 @@ function renderOverlayContent(data) {
                 <div class="moi-layout">
                     <div class="moi-left">
                         <div class="moi-avatar-ring">
-                            <img src="assets/maphoto.png" class="moi-avatar" alt="Alix Corbin">
+                            <img src="assets/alix-corbin.jpg" class="moi-avatar" alt="Alix Corbin">
                         </div>
                         <div class="moi-name">Alix Corbin</div>
                         <div class="moi-role">${isEn ? 'Developer in training' : 'Développeur en formation'}</div>
