@@ -80,8 +80,8 @@ const CHANNELS = [
         cardGradient: "linear-gradient(135deg, rgba(13,15,26,0.6), rgba(108,92,231,0.12))",
         cardLabelColor: "#a78bfa",
         cardLabelShadow: "0 0 12px rgba(108,92,231,0.6)",
-        desc: "Mon profil professionnel S4 — missions souhaitées, compétences tracées, parcours argumenté.",
-        descEn: "My S4 professional profile — desired missions, tracked skills, argued path.",
+        desc: "Mon profil professionnel, mis à jour au S5 avec l'alternance : missions souhaitées, compétences tracées, parcours argumenté.",
+        descEn: "My professional profile, updated in S5 with the apprenticeship: desired missions, tracked skills, argued path.",
         link: "profil/index.html",
         type: "profil",
         overlayTitle: "MON PROFIL PRO", overlayTitleEn: "MY PRO PROFILE",
@@ -478,7 +478,7 @@ function createChannelEl(data, index) {
                 <span class="ch-emoji">${ic('Card')}</span>
                 <h2 class="ch-label" style="color:#a78bfa;text-shadow:0 0 12px rgba(108,92,231,0.6)">${label}</h2>
                 <div style="position:absolute;bottom:10px;left:50%;transform:translateX(-50%);display:flex;gap:4px;white-space:nowrap">
-                    <span style="font-size:0.6rem;font-weight:700;padding:2px 7px;border-radius:8px;background:rgba(108,92,231,0.18);color:#a78bfa">S4</span>
+                    <span style="font-size:0.6rem;font-weight:700;padding:2px 7px;border-radius:8px;background:rgba(108,92,231,0.18);color:#a78bfa">S5</span>
                     <span style="font-size:0.6rem;font-weight:700;padding:2px 7px;border-radius:8px;background:rgba(74,192,224,0.15);color:#4ac0e0">Full-Stack</span>
                 </div>
             </div>`;

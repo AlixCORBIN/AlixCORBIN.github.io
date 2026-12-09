@@ -31,7 +31,7 @@ const WII_SCENES = {
         </g>
         <g class="wii-float wii-delay">
             <rect x="40" y="70" width="40" height="22" rx="11" fill="#fff" stroke="#c9c0f5" stroke-width="2"/>
-            <text x="60" y="85.5" text-anchor="middle" class="wii-svg-txt" fill="#6c5ce7" font-size="11">S4</text>
+            <text x="60" y="85.5" text-anchor="middle" class="wii-svg-txt" fill="#6c5ce7" font-size="11">S5</text>
         </g>`,
 
     // BUT Informatique : écran de code + toque
