@@ -17,8 +17,10 @@ export default defineConfig({
     assetsDir: 'assets',
     rollupOptions: {
       output: {
+        // app.js garde un nom fixe et sans ?v= : les jeux chargés à la demande importent "./app.js", une autre URL chargerait React deux fois
         entryFileNames: 'assets/app.js',
-        assetFileNames: (a) => (a.name && a.name.endsWith('.css') && a.name !== 'index.css' ? 'assets/[name].[ext]' : 'assets/app.[ext]'),
+        // la feuille principale porte un hash, pour ne jamais rester en cache après un déploiement
+        assetFileNames: (a) => (a.name && a.name.endsWith('.css') && a.name !== 'index.css' ? 'assets/[name].[ext]' : 'assets/app-[hash].[ext]'),
         // les jeux chargés à la demande portent un hash : un app.js neuf ne charge jamais un ancien chunk resté en cache
         chunkFileNames: 'assets/[name]-[hash].js',
       },

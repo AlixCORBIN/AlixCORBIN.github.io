@@ -6,7 +6,6 @@ import { loadHostRoom, clearHostRoom, loadLastRoom, clearLastRoom } from "../net
 import { loadPlayMii } from "../lib/mii.js";
 import { setCanApply } from "../lib/cloudSave.js";
 import { AccountMenu, ensureGuestPseudo } from "./AccountMenu.jsx";
-import { TournoiBox } from "./TournoiBox.jsx";
 import "../styles/rooms.css";
 import "../styles/lobby.css";
 
@@ -291,7 +290,6 @@ export function Lobby({ onStart }) {
               <button className="btn primary" disabled={code.trim().length < 5 || busy} onClick={() => start(null, "join")}>Rejoindre</button>
             </div>
           </div>
-          <TournoiBox />
           <div id="gchat-dock" className="c-box gchat-dock" />
           <div className="c-box pubbar">
             <button className={`switch ${isPublic ? "on" : ""}`} onClick={togglePub} aria-pressed={isPublic} aria-label="Salle publique"><i /></button>
